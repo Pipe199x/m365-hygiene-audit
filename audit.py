@@ -91,7 +91,7 @@ OFFBOARDING = ["Block sign-in and revoke sessions", "Reset password and remove M
                "Wipe or retire Intune devices and collect equipment", "Remove licences after the retention period"]
 
 
-def render(findings, as_of):
+def render(findings, as_of, source="input data"):
     rows = "".join(
         f'<tr class="{f["severity"]}"><td>{f["severity"]}</td><td>{html.escape(f["check"])}</td>'
         f'<td>{html.escape(f["subject"])}</td><td>{html.escape(f["detail"])}</td>'
@@ -102,7 +102,8 @@ def render(findings, as_of):
 <style>body{{font:14px system-ui;margin:2rem;max-width:1100px}}table{{border-collapse:collapse;width:100%}}
 td,th{{border:1px solid #ccc;padding:6px;text-align:left}}tr.high td:first-child{{color:#b00;font-weight:bold}}
 tr.medium td:first-child{{color:#a60}}</style>
-<h1>M365 IT hygiene audit</h1><p>As of {as_of}: {len(findings)} findings, {high} high severity.</p>
+<h1>M365 IT hygiene audit</h1><p>As of {as_of}: {len(findings)} findings, {high} high severity.
+Source: {html.escape(source)}.</p>
 <table><tr><th>Severity</th><th>Check</th><th>Subject</th><th>Detail</th><th>Action</th></tr>{rows}</table>
 <h2>Offboarding checklist (for each leaver still enabled)</h2><ol>{checklist}</ol>"""
 
@@ -121,9 +122,10 @@ def main():
     p.add_argument("--data", required=True)
     p.add_argument("--as-of", type=date.fromisoformat, default=date.today())
     p.add_argument("--out", default="report.html")
+    p.add_argument("--source", help="label shown in the report (default: the --data path)")
     a = p.parse_args()
     findings = run(a.data, a.as_of)
-    Path(a.out).write_text(render(findings, a.as_of), encoding="utf-8")
+    Path(a.out).write_text(render(findings, a.as_of, a.source or a.data), encoding="utf-8")
     for f in findings:
         print(f'{f["severity"]:6} {f["check"]:22} {f["subject"]}')
     print(f"Report written to {a.out}")

@@ -6,6 +6,10 @@ It reads JSON exported from Microsoft Graph (plus an HR leavers list) and writes
 
 > Built and tested on **synthetic, Graph-shaped sample data** (`sample_data/`, invented names on `example.org`). It has not yet been run against a live tenant.
 
+**[View the sample report live](https://pipe199x.github.io/m365-hygiene-audit/)**
+
+[![Sample report](docs/report.png)](https://pipe199x.github.io/m365-hygiene-audit/)
+
 ## Checks
 
 | Check | Severity | Why it matters |
