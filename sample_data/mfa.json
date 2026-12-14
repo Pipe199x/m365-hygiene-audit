@@ -1,0 +1,17 @@
+{
+  "value": [
+    {"userPrincipalName": "ana.ruiz@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "ben.okafor@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "chloe.martin@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "dmytro.koval@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "elena.petrova@example.org", "isMfaRegistered": false},
+    {"userPrincipalName": "farid.haddad@example.org", "isMfaRegistered": false},
+    {"userPrincipalName": "grace.osei@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "hugo.lambert@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "iryna.bondar@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "james.wright@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "karin.visser@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "lucas.moreau@example.org", "isMfaRegistered": true},
+    {"userPrincipalName": "reception@example.org", "isMfaRegistered": false}
+  ]
+}

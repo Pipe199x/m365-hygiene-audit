@@ -1,0 +1,17 @@
+{
+  "value": [
+    {"displayName": "Ana Ruiz", "userPrincipalName": "ana.ruiz@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-10T08:14:00Z"}},
+    {"displayName": "Ben Okafor", "userPrincipalName": "ben.okafor@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-11-14T17:02:00Z"}},
+    {"displayName": "Chloe Martin", "userPrincipalName": "chloe.martin@example.org", "accountEnabled": false, "signInActivity": {"lastSignInDateTime": "2026-09-30T16:40:00Z"}},
+    {"displayName": "Dmytro Koval", "userPrincipalName": "dmytro.koval@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-07-01T10:00:00Z"}},
+    {"displayName": "Elena Petrova", "userPrincipalName": "elena.petrova@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-12T09:30:00Z"}},
+    {"displayName": "Farid Haddad", "userPrincipalName": "farid.haddad@example.org", "accountEnabled": true, "signInActivity": null},
+    {"displayName": "Grace Osei", "userPrincipalName": "grace.osei@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-13T07:55:00Z"}},
+    {"displayName": "Hugo Lambert", "userPrincipalName": "hugo.lambert@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-11T12:20:00Z"}},
+    {"displayName": "Iryna Bondar", "userPrincipalName": "iryna.bondar@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-09T06:45:00Z"}},
+    {"displayName": "James Wright", "userPrincipalName": "james.wright@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-02T11:10:00Z"}},
+    {"displayName": "Karin Visser", "userPrincipalName": "karin.visser@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-13T14:05:00Z"}},
+    {"displayName": "Lucas Moreau", "userPrincipalName": "lucas.moreau@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-12T15:30:00Z"}},
+    {"displayName": "Reception (shared)", "userPrincipalName": "reception@example.org", "accountEnabled": true, "signInActivity": {"lastSignInDateTime": "2026-12-13T08:00:00Z"}}
+  ]
+}
